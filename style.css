@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* determina os valores no documento todo */
+* {
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+    /* para não aumentar a caixa conforme o conteúdo, só com os valores que eu passar */
+    font-family: "Raleway", sans-serif;
+}
+
+body {
+    display: flex;
+    /* Ativa o flexbox  */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* viewport height para ter exatamente o tamanho da tela */
+    background-image: url(Fotos/923151.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.container{
+    width: 420px;
+    background-color: transparent;
+    /* "transparent" deixa o  fundo transparente */
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    color: #fff;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2 );/* box shadow coloca uma sombra */
+    backdrop-filter: blur(10px);
+}
+
+/* alterando o h1 do container */
+.container h1 {
+    text-align: center;
+    font-size: 2em;
+}
+
+.caixa-botao {
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+    position: relative;
+    /* muda a posição do elemento de acordo com a minha necessidade */
+}
+
+/*  */
+.caixa-botao input {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid;
+    border-radius: 40px;
+    outline: none;
+    /* com o outline eu tirei a linha branca que contornava borda do meu border */
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+}
+
+/* pseudoelementos é quando tem 2 pontos */
+.caixa-botao input:placeholder {
+    color: #686767;
+}
+
+/* Movemos o icone e escolhemos onde ele deve ficar(colocamos dentro do input e também mudamos o tamanho do icone */
+.caixa-botao i {
+    position: absolute;
+    right: 20px;
+    top: 35%;
+    font-size: 20px;
+}
+
+/* alinha os parágtrafos dentro da caixa */
+.lembrar-senha {
+    display: flex;
+    /* para mexer no eixo principal na horizontal */
+    justify-content: space-between;
+    /* Aqui a gente colocou um espaçamento entre os parágrafos e grudamos nas extremidades */
+}
+
+/* mudamos o checkbox dentro da nossa caixa */
+.lembrar-senha label input {
+    margin-right: 5px;
+    accent-color: #fff;
+    /* ele muda a cor de fundo do checkbox */
+}
+
+.lembrar-senha a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.lembrar-senha a:hover {
+    text-decoration: underline;
+}
+
+/* mexemos na largura do botão "login", mudamos a cor, tamanho da letra, grossura da letra e colocamos uma sombra. */
+.login {
+    width: 100%;
+    height: 50px;
+    background-color: #fff;
+    border: none;
+    border-radius: 40px;
+    font-size: 1em;
+    color: #333;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/*  adicionamos hover para aplicar a mudança de fundo do login quando passamos o mouse encima */
+.login:hover {
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    transition: 0.3s;
+    /* transition é o tempo de animação enquanto o mouse estiver encima */
+}
+
+/* mudamos o tamanho da fonte, colocamos no centro, e colocamos uma margin */
+.registro {
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.registro a{
+        text-decoration: none;
+        color: #fff;
+}
+
+.registro a:hover{
+    text-decoration: underline;
+}
